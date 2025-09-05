@@ -1,0 +1,97 @@
+.navbar {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1.25rem 2rem;
+    background-color: white;
+    border-bottom: 1px solid #eee;
+    font-family: 'Inter', sans-serif;
+    box-sizing: border-box;
+}
+.topbar {
+    background-color: #4B8063;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-family: 'Inter', sans-serif;
+    padding: 0.5rem 2rem;
+    font-size: 0.9rem;
+  }
+  
+  .topbar p {
+    margin: 0;
+  }
+  
+  .topbar-right {
+    display: flex;
+    gap: 1rem;
+    align-items: center;
+  }
+  
+  .topbar-right span {
+    opacity: 0.8;
+  }
+  
+  .topbar-right strong {
+    font-weight: 600;
+  }
+  
+.navbar_left a {
+    align-items: end;
+    font-size: 1rem;
+    text-decoration: none;
+    font-weight: bold;
+    color: black;
+}
+
+.logoGreen {
+    color: #4B8063;
+    font-weight: 600;
+}
+
+.logoThumb {
+    color: black;
+    font-weight: 700;
+}
+
+.navbar_center {
+    display: flex;
+    gap: 2rem;
+}
+
+.navbar_center a {
+    color: black;
+    text-decoration: none;
+    font-weight: 500;
+    font-size: 1rem;
+}
+
+.navbar_center a:hover {
+    color: #2f3e46;
+}
+
+.search-bar {
+    border: none;
+    padding: 0.5rem 1rem;
+    outline: none;
+    width: 100%;
+    max-width: 300px;
+    box-sizing: border-box;
+}
+
+.search-btn {
+    border: none;
+    background-color: white;
+}
+
+
+.navbar_right {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}

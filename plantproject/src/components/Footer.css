@@ -1,0 +1,33 @@
+/* Footer */
+
+.footer{
+padding-left: 350px;
+padding-top: 0px;
+position: relative;
+align-items: flex-start;
+width: 1400px;
+height: 15%;
+bottom: 0;
+flex:bottom;
+display: flex;
+gap: 2rem;
+background-color: #E8EDDE;
+}
+.lightGreen {
+   
+    display: flex;
+    gap: 2rem; 
+    align-items: center;    
+    flex-wrap: wrap;
+    padding: 1rem 2rem;
+  }
+  
+  .lightGreen a {
+    align-items: center;
+    text-decoration: none;
+    color: black;
+    font-weight: 500;
+    font-size: 14px;
+    font-family: 'Inter', sans-serif;
+  }
+  
