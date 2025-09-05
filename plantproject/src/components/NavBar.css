@@ -95,3 +95,6 @@
     align-items: center;
     gap: 1rem;
 }
+.cartNumber{
+    flex:right;
+}

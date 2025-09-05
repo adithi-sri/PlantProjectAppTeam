@@ -4,7 +4,7 @@
  import { useState } from 'react';
  import {useEffect} from 'react';
  
- function Shop() {
+ function Shop({onBuy}) {
    const [showIndoor, setShowIndoor] = useState(false);
     const[showOutdoor, setShowOutdoor] = useState(false);
     const[showSun, setShowSun] = useState(false);

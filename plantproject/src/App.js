@@ -15,7 +15,14 @@ function App() {
   const toggleCart = () => {
     setShowCart(prev => !prev);
   };
+  const removeFromCart = (itemToRemove) => {
+    setCartItems(prevItems =>
+      prevItems.filter(item => item.id !== itemToRemove.id)
+    );
+  };
 
+  
+  
   const handleAddToCart = (item, quantity) => {
     const existing = cartItems.find(i => i.id === item.id);
     if (existing) {
@@ -31,7 +38,7 @@ function App() {
     <>
 
     <div className = "body">
-    <NavBar toggleCart = {toggleCart}/>
+    <NavBar toggleCart = {toggleCart} cartItems = {cartItems}/>
     
     {path === '/' || path === '/shop' ? (
       <>
@@ -43,6 +50,7 @@ function App() {
       <>
       <Hero value = {"About Us"}/>
       <About/>
+      <Cart cartItems={cartItems} setShowCart={setShowCart} removeFromCart = {removeFromCart}/>
       </>
     ) : null}
       {path === '/product' ? (
@@ -51,7 +59,7 @@ function App() {
         <Product onAddToCart={handleAddToCart}/>
         </>
       ) : null}
-    {showCart && <Cart cartItems={cartItems} setShowCart={setShowCart} />}
+    {showCart && <Cart cartItems={cartItems} setShowCart={setShowCart} removeFromCart = {removeFromCart}/>}
     <Footer/>
     
     </div>

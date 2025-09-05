@@ -1,10 +1,11 @@
 import './Cart.css'
 import {useState} from 'react'
 
-function Cart({ cartItems, setShowCart }){
-    //const subtotal = cartItems.reduce((total, item) => total + item.price * item.quantity, 0);
+function Cart({ cartItems, setShowCart, removeFromCart }){
+    const subtotal = cartItems.reduce((total, item) => total + item.price * item.quantity, 0);
+    
     return(
-        
+             
         <div className="cart-modal-overlay" onClick={() => setShowCart(false)}>
       <div className="cart-modal" onClick={e => e.stopPropagation()}>
         <div className="cart-header">
@@ -21,14 +22,14 @@ function Cart({ cartItems, setShowCart }){
                 <p className="size">{item.size || "Small"}</p>
                 <p>Quantity:</p>
                 <div className="quantity-control">
-                  <button>−</button>
+                  
                   <span>{item.quantity}</span>
-                  <button>+</button>
+                  
                 </div>
               </div>
               <div className="cart-item-price">
                 <p>${item.price}</p>
-                <button className="delete-btn">🗑️</button>
+                <button onClick={()=> removeFromCart(item)} className="delete-btn">X</button>
               </div>
             </div>
           ))}
@@ -37,10 +38,10 @@ function Cart({ cartItems, setShowCart }){
         <div className="cart-footer">
           <div className="subtotal">
             <span>Subtotal</span>
-            {/* <strong>${subtotal.toFixed(2)}</strong> */}
+            <strong>${subtotal.toFixed(2)}</strong>
           </div>
           <button className="checkout-btn">CHECKOUT</button>
-        </div>
+        </div>  
       </div>
     </div>
   

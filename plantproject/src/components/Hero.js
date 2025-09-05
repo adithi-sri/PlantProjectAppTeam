@@ -8,7 +8,7 @@ function Hero({value}){
         <>
             
             <h1 className = 'shop'>{value}</h1>
-            <h2 className = 'description'> Find the perfect plant for your space </h2>
+            <h2 className = 'descrip    tion'> Find the perfect plant for your space </h2>
             
         </>
     )

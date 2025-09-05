@@ -2,7 +2,7 @@ import './NavBar.css'
 import searchIcon from '../assets/image-search.png'
 import cart from '../assets/image-cart.png'
 import Cart from '../pages/Cart'
-function NavBar({toggleCart}){
+function NavBar({toggleCart, cartItems}){
     return(
         <>
         <div className="topbar">
@@ -29,6 +29,7 @@ function NavBar({toggleCart}){
                 <button className="search-btn"><img src = {searchIcon}  style={{ width: '16px', height: '16px' }}></img></button>
                 <button className = "search-btn">
                     <img onClick={toggleCart} src= {cart} style={{ width: '16px', height: '16px' }}></img>
+                    <span className = "cartNumber">{cartItems.length}</span>
                 </button>
                 
             </div>
